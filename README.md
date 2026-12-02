@@ -4,7 +4,7 @@ Look up Denver International Airport without an account, then use a free key to 
 
 ## Look up an airport without a key
 
-The anonymous limit is two requests per minute. Choose one example to start.
+The anonymous limit is six requests per minute, shared across endpoints. If you poll one endpoint, wait about 10 seconds between calls. Choose one example to start.
 
 ```sh
 curl --fail-with-body https://api.freeflightmap.com/v1/airports/KDEN
